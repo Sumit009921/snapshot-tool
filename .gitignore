@@ -1,0 +1,9 @@
+snapshot_prev.txt
+snapshot_curr.txt
+snapshot_old.txt
+report.txt
+snapshot_tool
+main
+snapshot
+*.o
+snapshots/
